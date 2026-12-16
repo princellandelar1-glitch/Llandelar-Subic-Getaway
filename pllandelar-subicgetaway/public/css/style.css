@@ -842,6 +842,7 @@ footer img:hover {
 }
 
 .auth-shell-login .auth-panel {
+  box-sizing: border-box;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
   max-width: 480px;
@@ -870,6 +871,7 @@ footer img:hover {
 
 .auth-shell-login .submit-btn {
   background: #286874;
+  border-radius: 0;
   transition: background 0.2s ease;
 }
 
