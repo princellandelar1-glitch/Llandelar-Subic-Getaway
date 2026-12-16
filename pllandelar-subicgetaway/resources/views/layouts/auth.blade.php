@@ -6,7 +6,7 @@
     <title>@yield('title', 'Subic Getaway')</title>
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
-<body>
+<body class="@yield('body-class')">
     @include('partials.header')
 
     <main class="auth-page">

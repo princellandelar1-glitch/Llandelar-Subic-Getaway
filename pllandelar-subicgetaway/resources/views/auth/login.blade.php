@@ -1,6 +1,7 @@
 @extends('layouts.auth')
 
 @section('title', 'Log In | Subic Getaway')
+@section('body-class', 'login-page')
 
 @section('content')
     <section class="auth-shell auth-shell-login">
