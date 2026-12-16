@@ -1,4 +1,4 @@
 <p class="booking-login-prompt">
-    Sign in or create a guest account before submitting a booking request.
-    <a href="{{ route('login') }}">Log in</a> or <a href="{{ route('register') }}">register</a>.
+    You can submit a request without an account.
+    <a href="{{ route('login') }}">Log in</a> to prefill your details.
 </p>

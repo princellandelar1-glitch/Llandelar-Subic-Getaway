@@ -16,7 +16,7 @@ class BookingSeeder extends Seeder
      */
     public function run(): void
     {
-        $hotelId = Hotel::where('name', 'Hotels Near the Bay')->value('id')
+        $hotelId = Hotel::where('name', 'Bayview Lodge')->value('id')
             ?? Hotel::query()->value('id');
 
         if (! $hotelId) {

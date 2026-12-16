@@ -3,16 +3,7 @@
 @section('title', 'Log In | Subic Getaway')
 
 @section('content')
-    <section class="auth-shell">
-        <div class="auth-visual">
-            <img src="{{ asset('images/HOme page/home page 2.jpg') }}" alt="Subic Bay shoreline">
-            <div class="auth-visual-caption">
-                <span class="auth-eyebrow">SUBIC GETAWAY</span>
-                <h1>Your next bay-side stay starts here.</h1>
-                <p>Sign in to send booking requests and keep your travel details in one place.</p>
-            </div>
-        </div>
-
+    <section class="auth-shell auth-shell-login">
         <div class="auth-panel">
             <section class="auth-card">
                 <h2>Welcome back</h2>

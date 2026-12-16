@@ -32,7 +32,7 @@ Route::redirect('/hotelpage', '/hotels-resto')->name('hotelpage');
 
 // Bookings and messages
 Route::get('/book', [PublicSiteController::class, 'createBooking'])->name('bookings.create');
-Route::post('/book', [PublicSiteController::class, 'storeBooking'])->middleware('auth')->name('bookings.store');
+Route::post('/book', [PublicSiteController::class, 'storeBooking'])->name('bookings.store');
 Route::post('/messages', [PublicSiteController::class, 'storeMessage'])->name('messages.store');
 
 // Admin

@@ -26,6 +26,22 @@ class EnsureUserIsAdminTest extends TestCase
         $response->assertForbidden();
     }
 
+    public function test_non_admin_user_is_forbidden_from_every_admin_page(): void
+    {
+        $user = User::factory()->create();
+
+        $this->actingAs($user);
+
+        foreach ([
+            'admin.hotels.index',
+            'admin.amenities.index',
+            'admin.rooms.index',
+            'admin.bookings.index',
+        ] as $routeName) {
+            $this->get(route($routeName))->assertForbidden();
+        }
+    }
+
     public function test_admin_user_can_view_admin_page(): void
     {
         $admin = User::factory()->admin()->create();

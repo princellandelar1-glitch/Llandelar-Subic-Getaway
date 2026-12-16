@@ -834,6 +834,50 @@ footer img:hover {
   padding: 40px 20px;
 }
 
+.auth-shell-login {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  max-width: none;
+}
+
+.auth-shell-login .auth-panel {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  max-width: 480px;
+  min-height: 0;
+  padding: 40px;
+  width: 100%;
+}
+
+.auth-shell-login .auth-card h2 {
+  border-bottom: 1px solid #e5e7eb;
+  color: #202a30;
+}
+
+.auth-shell-login .form-group label {
+  color: #34434a;
+}
+
+.auth-shell-login .form-group input {
+  background: #fff;
+}
+
+.auth-shell-login .form-group input:focus {
+  border-color: #3d7782;
+  box-shadow: 0 0 0 3px rgba(61, 119, 130, 0.14);
+}
+
+.auth-shell-login .submit-btn {
+  background: #286874;
+  transition: background 0.2s ease;
+}
+
+.auth-shell-login .submit-btn:hover {
+  background: #20545e;
+  transform: none;
+}
+
 .auth-visual {
   border-radius: 8px 0 0 8px;
   min-height: 420px;

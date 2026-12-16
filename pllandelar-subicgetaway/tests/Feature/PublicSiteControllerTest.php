@@ -11,12 +11,11 @@ class PublicSiteControllerTest extends TestCase
 {
     use LazilyRefreshDatabase;
 
-    public function test_valid_booking_creates_record_and_shows_success(): void
+    public function test_guest_booking_creates_record_and_shows_success(): void
     {
         $hotel = Hotel::factory()->create();
-        $user = User::factory()->create();
 
-        $response = $this->actingAs($user)->post(route('bookings.store'), [
+        $response = $this->post(route('bookings.store'), [
             'hotel_id' => $hotel->id,
             'full_name' => 'Juan Dela Cruz',
             'destination' => 'Subic Bay',
@@ -40,6 +39,21 @@ class PublicSiteControllerTest extends TestCase
             'guests' => 3,
             'notes' => "Destination: Subic Bay\nContact number: 09171234567\nPreferred contact: email",
         ]);
+    }
+
+    public function test_authenticated_booking_prefills_user_details(): void
+    {
+        $hotel = Hotel::factory()->create();
+        $user = User::factory()->create([
+            'name' => 'Jane Doe',
+            'email' => 'jane@example.com',
+        ]);
+
+        $response = $this->actingAs($user)->get(route('bookings.create'));
+
+        $response->assertOk();
+        $response->assertSee('Jane Doe');
+        $response->assertSee('jane@example.com');
     }
 
     public function test_valid_message_creates_record_and_shows_success(): void

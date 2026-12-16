@@ -16,7 +16,7 @@ class AmenitySeeder extends Seeder
      */
     public function run(): void
     {
-        $hotel = Hotel::where('name', 'Hotels Near the Bay')->first()
+        $hotel = Hotel::where('name', 'Bayview Lodge')->first()
             ?? Hotel::query()->first();
 
         if (! $hotel) {
